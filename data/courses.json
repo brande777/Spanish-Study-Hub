@@ -1,0 +1,96 @@
+{
+  "courses": [
+    {
+      "id": "spanish-1",
+      "title": "Spanish I",
+      "icon": "📚",
+      "description": "Vocabulary, descriptions, and personality characteristics",
+      "accent": "#7c3aed",
+      "units": [
+        {
+          "id": "u1-set3-personality",
+          "title": "U1 ¿Quién soy yo? — Set 3",
+          "subtitle": "Personality & Characteristics",
+          "source": "Uploaded vocabulary sheet",
+          "items": [
+            {"en":"artistic","es":"artístico/a","tags":["personality"]},
+            {"en":"sports-minded","es":"deportista","tags":["personality"]},
+            {"en":"intelligent","es":"inteligente","tags":["personality"]},
+            {"en":"impatient","es":"impaciente","tags":["personality"]},
+            {"en":"messy","es":"desordenado/a","tags":["personality"]},
+            {"en":"neat","es":"ordenado/a","tags":["personality"]},
+            {"en":"funny","es":"gracioso/a","tags":["personality"]},
+            {"en":"studious","es":"estudioso/a","tags":["personality"]},
+            {"en":"hard-worker","es":"trabajador/a","tags":["personality"]},
+            {"en":"lazy","es":"perezoso/a","tags":["personality"]},
+            {"en":"sociable","es":"sociable","tags":["personality"]},
+            {"en":"daring","es":"atrevido/a","tags":["personality"]},
+            {"en":"talented","es":"talentoso/a","tags":["personality"]},
+            {"en":"shy","es":"reservado/a; tímido/a","tags":["personality"]},
+            {"en":"serious","es":"serio/a","tags":["personality"]},
+            {"en":"good","es":"bueno/a","tags":["personality"]},
+            {"en":"patient","es":"paciente","tags":["personality"]},
+            {"en":"friendly, nice","es":"simpático/a","tags":["personality"]},
+            {"en":"athletic","es":"atlético/a","tags":["personality"]},
+            {"en":"nice","es":"amable","tags":["personality"]},
+            {"en":"annoying","es":"fastidioso/a","tags":["personality"]}
+          ]
+        },
+        {
+          "id": "u1-descriptions-people",
+          "title": "U1 ¿Quién soy yo? — Descriptions A",
+          "subtitle": "People, size, age, and appearance",
+          "source": "Uploaded vocabulary sheet",
+          "items": [
+            {"en":"funny","es":"cómico/a","tags":["description"]},
+            {"en":"happy","es":"feliz","tags":["description"]},
+            {"en":"boring","es":"aburrido/a","tags":["description"]},
+            {"en":"boy/girl","es":"chico/a","tags":["people"]},
+            {"en":"child; boy/girl","es":"niño/a","tags":["people"]},
+            {"en":"woman","es":"mujer","tags":["people"]},
+            {"en":"man","es":"hombre","tags":["people"]},
+            {"en":"big, large","es":"grande","tags":["description"]},
+            {"en":"student (male or female)","es":"estudiante","tags":["people"]},
+            {"en":"family","es":"familia","tags":["people"]},
+            {"en":"tall","es":"alto/a","tags":["appearance"]},
+            {"en":"short","es":"bajo/a","tags":["appearance"]},
+            {"en":"big","es":"grande","tags":["appearance"]},
+            {"en":"small","es":"pequeño/a","tags":["appearance"]},
+            {"en":"young","es":"joven","tags":["appearance"]},
+            {"en":"old","es":"viejo/a","tags":["appearance"]},
+            {"en":"good looking","es":"bonito/a; guapo/a","tags":["appearance"]},
+            {"en":"ugly","es":"feo/a","tags":["appearance"]},
+            {"en":"fat","es":"gordo/a","tags":["appearance"]},
+            {"en":"skinny","es":"delgado/a; flaco/a","tags":["appearance"]},
+            {"en":"to have _ eyes…","es":"tener ojos…","tags":["eyes"]},
+            {"en":"blue","es":"azules","tags":["eyes"]},
+            {"en":"hazel","es":"castaños","tags":["eyes"]},
+            {"en":"brown","es":"marrones","tags":["eyes"]},
+            {"en":"gray","es":"grises","tags":["eyes"]},
+            {"en":"black","es":"negros","tags":["eyes"]},
+            {"en":"green","es":"verdes","tags":["eyes"]}
+          ]
+        },
+        {
+          "id": "u1-descriptions-hair",
+          "title": "U1 ¿Quién soy yo? — Descriptions B",
+          "subtitle": "Hair color, length, and texture",
+          "source": "Uploaded vocabulary sheet",
+          "items": [
+            {"en":"to have _ hair…","es":"tener pelo…","tags":["hair"]},
+            {"en":"light-brown","es":"castaño","tags":["hair"]},
+            {"en":"dark-brown","es":"moreno","tags":["hair"]},
+            {"en":"gray (hair)","es":"canoso","tags":["hair"]},
+            {"en":"short","es":"corto","tags":["hair"]},
+            {"en":"long","es":"largo","tags":["hair"]},
+            {"en":"straight","es":"lacio","tags":["hair"]},
+            {"en":"curly","es":"rizado","tags":["hair"]},
+            {"en":"blonde","es":"rubio","tags":["hair"]},
+            {"en":"bald","es":"calvo","tags":["hair"]},
+            {"en":"redheaded","es":"pelirrojo","tags":["hair"]}
+          ]
+        }
+      ]
+    }
+  ]
+}
